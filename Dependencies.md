@@ -58,7 +58,7 @@ Add the following lines to the bottom of the file:
 # Project-specific environments
 source /home/data/cis/training-week-2019/environments
 
-prompt1="\[\e[1;39m\]\u@\h:\W\$\[\e[0m\]”
+prompt1="\[\e[1;39m\]\u@\h:\W\$\[\e[0m\]"
 PROMPT_COMMAND='PS1="\[\e[1;33m\]${project_name}\[\e[0;0m\]${prompt1} "'
 ```
 
