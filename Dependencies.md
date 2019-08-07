@@ -88,11 +88,13 @@ srun --pty bash -i
 To kill the job and leave that node, simply type `exit`.
 
 # Port forwarding
-Now that you have `ssh`ed onto your allocated processing node, you will open a Jupyter notebook and use port forwarding to access it through your preferred web browser. (Note: the following instructions are adapted from [this very helpful resource](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh)).
+~~Now that you have `ssh`ed onto your allocated processing node~~, you will open a Jupyter notebook and use port forwarding to access it through your preferred web browser. (Note: the following instructions are adapted from [this very helpful resource](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh)).
+
+First, activate an environment (e.g., `training_env`) to gain access to Jupyter notebook.
 
 In the terminal that is accessing the HPC, open a Jupyter notebook _without_ opening the web browser:
 
-`ipython notebook --no-browser --port=8889`
+`jupyter notebook --no-browser --port=8889`
 
 Now, in a separate terminal that isn't accessing the HPC, start an SSH tunnel:
 
