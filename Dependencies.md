@@ -15,7 +15,7 @@ The terminal will now prompt you for your password. Use the same password you us
 Now you should be on the HPC. You will automatically be logged on in your home directory (i.e., `/home/[username]`). This is a folder that no one except you and the HPC admins can access. You will put a lot of your work here, including materials for the training.
 
 # Set up SSH key for your laptop
-Following [these instructions](http://www.linuxproblem.org/art_9.html).
+This will allow you to SSH onto the HPC without having to type in your password. (Note: the following instructions are adapted from [this resource](http://www.linuxproblem.org/art_9.html)).
 
 First, generate authentication keys for your laptop. In your laptop terminal (i.e., *not* SSHed onto the HPC):
 ```
