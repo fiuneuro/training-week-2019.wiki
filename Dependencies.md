@@ -94,18 +94,31 @@ First, activate an environment (e.g., `training_env`) to gain access to Jupyter 
 
 In the terminal that is accessing the HPC, open a Jupyter notebook _without_ opening the web browser:
 
-`jupyter notebook --no-browser --port=8889`
+`jupyter notebook --no-browser --port=8888`
+
+This will show something like the following:
+
+```
+[I 14:53:04.250 NotebookApp] Serving notebooks from local directory: /home/bpank001
+[I 14:53:04.250 NotebookApp] 0 active kernels
+[I 14:53:04.250 NotebookApp] The Jupyter Notebook is running at: http://localhost:8889/?token=f43fc7ced0cc389e5178f1f5c2757f72517073333f44866b
+[I 14:53:04.250 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 14:53:04.251 NotebookApp]
+   Copy/paste this URL into your browser when you connect for the first time,
+   to login with a token:
+       http://localhost:8888/?token=f43fc7ced0cc389e5178f1f5c2757f72517073555f44866b
+```
 
 Now, in a separate terminal that isn't accessing the HPC, start an SSH tunnel:
 
-`ssh -N -L localhost:8888:localhost:8889 remote_user@remote_host`
+`ssh -N -L localhost:8888:localhost:8888 remote_user@remote_host`
 
 Remember to replace `remote_user@remote_host` with the name of the processing node. For example, if we were doing this with a login node, I would have `tsalo006@hpclogin02.fiu.edu`. 
 
 You will need to leave this terminal open while using the Jupyter notebook.
 
-Now, open your preferred browser and put the following in the address bar:
+Now, open your preferred browser and paste the URL from the first window:
 
-`localhost:8888`
+`http://localhost:8888/?token=f43fc7ced0cc389e5178f1f5c2757f72517073555f44866b`
 
 The browser will now show the Jupyter notebook hub, within which you can open an existing notebook or create a new one.
