@@ -17,7 +17,7 @@ Now you should be on the HPC. You will automatically be logged on in your home d
 # Set up SSH key for your laptop
 Following [these instructions](http://www.linuxproblem.org/art_9.html).
 
-First, generate authentication keys for your laptop. In your laptop terminal:
+First, generate authentication keys for your laptop. In your laptop terminal (i.e., *not* SSHed onto the HPC):
 ```
 ssh-keygen -t rsa
 ```
