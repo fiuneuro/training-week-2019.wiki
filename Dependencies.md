@@ -12,8 +12,19 @@ Remember to replace [username] with your FIU username! E.g., tsalo006, mtobia, a
 
 The terminal will now prompt you for your password. Use the same password you use for your email and MyFIU.
 
+Now you should be on the HPC. You will automatically be logged on in your home directory (i.e., `/home/[username]`). This is a folder that no one except you and the HPC admins can access. You will put a lot of your work here, including materials for the training.
+
+# Clone the training-week-2019 repository to the HPC
+Now that you’re on the HPC, you're going to use `git` (which should be set up now) to clone the training repository to your home directory on the HPC.
+
+First, fork the repository to your GitHub account. Go to the [repository page on GitHub](https://github.com/FIU-Neuro/training-week-2019). You will see a Fork button at the top-right of the page. Click that button and select your username if it asks which account to fork to. It will take a moment, but the forking process will create a copy of the repository under your account (e.g., `tsalo/training-week-2019` instead of `FIU-Neuro/training-week-2019`).
+
+Now, clone your fork to the HPC. In your terminal (you should still be in your home directory), type `git clone git@github.com:[username]/training-week-2019.git`. **Remember to change [username] to your username!**
+
+This will download the repository to your home directory. You should now have a folder in your home directory called `training-week-2019` with all of the materials we will use for the training.
+
 # Loading environments
-Now that you’re on the HPC, you will edit your **.bashrc** file, which automatically runs every time you open a terminal on the HPC.
+You will now edit your **.bashrc** file, which automatically runs every time you open a terminal on the HPC.
 
 ```bash
 nano .bashrc
@@ -68,4 +79,3 @@ Now, open your preferred browser and put the following in the address bar:
 `localhost:8888`
 
 The browser will now show the Jupyter notebook hub, within which you can open an existing notebook or create a new one.
-
