@@ -27,7 +27,7 @@ Just hit Enter for the filename and password (so there is no password).
 Now add your laptop's public key to the list of authorized keys on the HPC:
 
 ```
-cat .ssh/id_rsa.pub | ssh [username]@hpclogin01.fiu.edu 'cat >> .ssh/authorized_keys'
+cat .ssh/id_rsa.pub | ssh [username]@hpclogin02.fiu.edu 'cat >> .ssh/authorized_keys'
 ```
 
 **Remember to replace [username] with your username!**
