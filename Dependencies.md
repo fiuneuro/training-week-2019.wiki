@@ -74,21 +74,15 @@ Enter
 
 To activate the training environment, you'll need to close out of your current terminal and `ssh` onto the HPC again. Then, simply type `training_env` in the terminal to activate the environment. To deactivate the environment, type `leave_env` in the terminal.
 
-# Interactive jobs
-We will be using a tool called [Jupyter notebook](https://jupyter-notebook.readthedocs.io) for most of the interactive sessions within the training. We will run these notebooks on the HPC in order to access the training environment and data stored there.
-
-To do this, each person needs to start an "interactive job", which gives you access to a processing node (rather than a login or visualization node). To do this, you need to do the following from a login or visualization node:
-
-```
-module load slurm
-
-srun --pty bash -i
-```
-
-To kill the job and leave that node, simply type `exit`.
-
 # Port forwarding
-~~Now that you have `ssh`ed onto your allocated processing node~~, you will open a Jupyter notebook and use port forwarding to access it through your preferred web browser. (Note: the following instructions are adapted from [this very helpful resource](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh)).
+We will use port forwarding from a specific visualization node for our interactive coding sessions.
+To `ssh` onto the visualization node, do:
+
+```
+ssh [username]@v003
+```
+
+Now that you have `ssh`ed onto the visualization node, you will open a Jupyter notebook and use port forwarding to access it through your preferred web browser. (Note: the following instructions are adapted from [this very helpful resource](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh)).
 
 First, activate an environment (e.g., `training_env`) to gain access to Jupyter notebook.
 
