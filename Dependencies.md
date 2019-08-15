@@ -88,7 +88,7 @@ First, activate an environment (e.g., `training_env`) to gain access to Jupyter 
 
 In the terminal that is accessing the HPC, open a Jupyter notebook _without_ opening the web browser:
 
-`jupyter notebook --no-browser --port=8888`
+`jupyter notebook --no-browser --port=[portnumber]`
 
 This will show something like the following:
 
@@ -103,11 +103,13 @@ This will show something like the following:
        http://localhost:8888/?token=f43fc7ced0cc389e5178f1f5c2757f72517073555f44866b
 ```
 
+Remember to replace `[portnumber]` with your assigned port number.
+
 Now, in a separate terminal that isn't accessing the HPC, start an SSH tunnel:
 
-`ssh -N -L localhost:8888:localhost:8888 remote_user@remote_host`
+`ssh -N -L localhost:[portnumber]:localhost:[portnumber] [username]@v003.fiu.edu`
 
-Remember to replace `remote_user@remote_host` with the name of the processing node. For example, if we were doing this with a login node, I would have `tsalo006@hpclogin02.fiu.edu`. 
+Remember to replace `[portnumber]` with your assigned port number and `[username]` with your username.
 
 You will need to leave this terminal open while using the Jupyter notebook.
 
